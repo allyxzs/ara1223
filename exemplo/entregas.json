@@ -1,0 +1,50 @@
+[
+  {
+    "id": "D1",
+    "customer": "Ana",
+    "status": "out_for_delivery",
+    "eta_min": 9
+  },
+  {
+    "id": "D2",
+    "customer": "Bruno",
+    "status": "failed",
+    "eta_min": 0
+  },
+  {
+    "id": "D3",
+    "customer": "Carla",
+    "status": "delayed",
+    "eta_min": 55
+  },
+  {
+    "id": "D4",
+    "customer": "Diego",
+    "status": "pending",
+    "eta_min": 180
+  },
+  {
+    "id": "D5",
+    "customer": "Elisa",
+    "status": "delivered",
+    "eta_min": 0
+  },
+  {
+    "id": "D6",
+    "customer": "Fabio",
+    "status": "out_for_delivery",
+    "eta_min": 42
+  },
+  {
+    "id": "D7",
+    "customer": "Gabi",
+    "status": "pending",
+    "eta_min": 240
+  },
+  {
+    "id": "D8",
+    "customer": "Heitor",
+    "status": "unknown",
+    "eta_min": 90
+  }
+]
